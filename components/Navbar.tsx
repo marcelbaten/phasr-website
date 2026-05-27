@@ -19,7 +19,8 @@ export default function Navbar() {
   const navLinks = [
     { href: "#features", label: t.nav.features },
     { href: "#disciplines", label: t.nav.disciplines },
-    { href: "#pricing", label: t.nav.pricing },
+    // Pricing link hidden together with the Pricing section while the
+    // monetisation model is being reconsidered.
     { href: "#faq", label: t.nav.faq },
   ];
 

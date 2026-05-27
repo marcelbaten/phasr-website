@@ -14,7 +14,7 @@ export const translations = {
       headline1: "Train smarter.",
       headline2: "Race faster.",
       subline:
-        "Smart training plans for runners, triathletes and Hyrox athletes. Synced with Garmin and Apple Health. Built by athletes, for athletes.",
+        "Training plans that adapt to how your week actually goes. For runners, triathletes and Hyrox athletes. Synced with Garmin and Apple Health.",
       appStoreLabel: "Download on the",
       appStoreName: "App Store",
       viewFeatures: "View all features →",
@@ -68,7 +68,7 @@ export const translations = {
           title: "Planning",
           subtitle: "Smart · Adaptive · Personal",
           description:
-            "Enter your race date and Phasr builds backwards. Periodization, tapering and recovery weeks are automatically scheduled based on your availability.",
+            "Enter your race date and Phasr builds backwards. Periodization, tapering and recovery weeks scheduled around your availability. Missed two sessions? The plan shifts by a week. Three strong weeks? Get a volume bump suggestion.",
         },
       ],
     },
@@ -179,7 +179,7 @@ export const translations = {
       items: [
         {
           q: "Is Phasr really free?",
-          a: "Yes. The core app (training plan generation, Garmin sync, Apple Health, weekly planning) is completely free and will stay that way. AI Coach is an optional paid upgrade coming soon.",
+          a: "Yes. Phasr is completely free: plan generation for running, triathlon and Hyrox, Garmin sync, Apple Health integration, weekly planning and the adaptive engine that adjusts your plan as life gets in the way.",
         },
         {
           q: "How does Garmin sync work?",
@@ -244,7 +244,7 @@ export const translations = {
       headline1: "Train smarter.",
       headline2: "Race faster.",
       subline:
-        "Slimme trainingsplannen voor hardlopers, triatleten en Hyrox-atleten. Gesynchroniseerd met Garmin en Apple Health. Gebouwd door atleten, voor atleten.",
+        "Trainingsplannen die zich aanpassen aan hoe jouw week echt verloopt. Voor hardlopers, triatleten en Hyrox-atleten. Gesynchroniseerd met Garmin en Apple Health.",
       appStoreLabel: "Download in de",
       appStoreName: "App Store",
       viewFeatures: "Bekijk alle features →",
@@ -298,7 +298,7 @@ export const translations = {
           title: "Planning",
           subtitle: "Slim · Adaptief · Persoonlijk",
           description:
-            "Geef je racedag op en Phasr bouwt achteruit. Periodisering, tapering en herstelweken worden automatisch ingepland op basis van jouw beschikbaarheid.",
+            "Geef je racedag op en Phasr bouwt achteruit. Periodisering, tapering en herstelweken ingepland rond jouw beschikbaarheid. Twee sessies gemist? Het plan schuift een week op. Drie sterke weken? Krijg een voorstel voor meer volume.",
         },
       ],
     },
@@ -409,7 +409,7 @@ export const translations = {
       items: [
         {
           q: "Is Phasr echt gratis?",
-          a: "Ja. De core-app (trainingsplannen genereren, Garmin sync, Apple Health, weekplanning) is volledig gratis en blijft dat ook. AI Coach is een optionele betaalde upgrade die binnenkort beschikbaar komt.",
+          a: "Ja. Phasr is volledig gratis: plan-generatie voor hardlopen, triathlon en Hyrox, Garmin-sync, Apple Health-integratie, weekplanning en de adaptive engine die je plan bijschaaft als het leven tegenwerkt.",
         },
         {
           q: "Hoe werkt de Garmin-synchronisatie?",

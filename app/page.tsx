@@ -3,8 +3,12 @@ import Hero from "@/components/Hero";
 import SocialProof from "@/components/SocialProof";
 import Features from "@/components/Features";
 import DisciplineTabs from "@/components/DisciplineTabs";
-import Pricing from "@/components/Pricing";
-import AICoachTeaser from "@/components/AICoachTeaser";
+// Pricing and AICoachTeaser are temporarily hidden until the monetisation
+// model is decided. The adaptive engine that was teased as AI Coach now
+// ships free in v2.0, so the pricing comparison needs to be reframed before
+// it is shown again.
+// import Pricing from "@/components/Pricing";
+// import AICoachTeaser from "@/components/AICoachTeaser";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 
@@ -16,8 +20,6 @@ export default function Home() {
       <SocialProof />
       <Features />
       <DisciplineTabs />
-      <Pricing />
-      <AICoachTeaser />
       <FAQ />
       <Footer />
     </main>
