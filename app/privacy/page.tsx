@@ -26,7 +26,7 @@ const content: Record<"en" | "nl", Policy> = {
       {
         heading: "Who we are",
         body: [
-          "Phasr is a training app for runners, triathletes, cyclists and Hyrox athletes, operated from the Netherlands. This policy covers the Phasr app and the website gophasr.com. Questions? Email us at support@gophasr.com.",
+          "Phasr is a training app for runners, triathletes, cyclists and Hyrox athletes. Phasr is made by Baschi, based in the Netherlands. Baschi is responsible for the processing of personal data described here. This policy covers the Phasr app and the website gophasr.com. Questions? Email us at support@gophasr.com.",
         ],
       },
       {
@@ -122,7 +122,7 @@ const content: Record<"en" | "nl", Policy> = {
       {
         heading: "Wie wij zijn",
         body: [
-          "Phasr is een trainingsapp voor hardlopers, triatleten, fietsers en Hyrox-atleten, gevestigd in Nederland. Dit beleid geldt voor de Phasr-app en de website gophasr.com. Vragen? Mail naar support@gophasr.com.",
+          "Phasr is een trainingsapp voor hardlopers, triatleten, fietsers en Hyrox-atleten. Phasr is gemaakt door Baschi, gevestigd in Nederland. Baschi is verantwoordelijk voor de verwerking van persoonsgegevens die hier wordt beschreven. Dit beleid geldt voor de Phasr-app en de website gophasr.com. Vragen? Mail naar support@gophasr.com.",
         ],
       },
       {
