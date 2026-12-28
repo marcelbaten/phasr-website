@@ -25,7 +25,7 @@ export default function DisciplineTabs() {
         </div>
 
         {/* Tabs */}
-        <div className="flex justify-center gap-2 mb-10">
+        <div className="flex flex-wrap justify-center gap-2 mb-10">
           {t.disciplines.items.map((d) => (
             <button
               key={d.id}

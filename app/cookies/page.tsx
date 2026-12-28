@@ -7,7 +7,7 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 const content = {
   en: {
     title: "Cookie Policy",
-    updated: "Last updated: March 2026",
+    updated: "Last updated: December 28, 2026",
     sections: [
       {
         heading: "What are cookies?",
@@ -15,7 +15,7 @@ const content = {
       },
       {
         heading: "What we store",
-        body: "We currently store one item in your browser: your cookie consent preference (accepted or declined). This is stored in localStorage so we do not ask for your preference on every visit. It is not a tracking cookie and does not leave your device.",
+        body: "We store at most two items in your browser: your choice in the cookie banner (accepted or declined) and the language you pick. Both are kept in localStorage so we do not have to ask again on every visit. They are not tracking cookies and are not sent to us.",
       },
       {
         heading: "Analytics and tracking",
@@ -27,7 +27,7 @@ const content = {
       },
       {
         heading: "Your choices",
-        body: "You can clear your browser storage at any time through your browser settings. Doing so will reset your cookie preference and the consent banner will appear again on your next visit. You can also decline non-essential cookies using the banner at the bottom of the page.",
+        body: "You can clear your browser storage at any time through your browser settings. Doing so will reset your language and cookie preference, and the consent banner will appear again on your next visit. You can also decline non-essential cookies using the banner at the bottom of the page.",
       },
       {
         heading: "Contact",
@@ -37,7 +37,7 @@ const content = {
   },
   nl: {
     title: "Cookiebeleid",
-    updated: "Laatste update: maart 2026",
+    updated: "Laatste update: 28 december 2026",
     sections: [
       {
         heading: "Wat zijn cookies?",
@@ -45,7 +45,7 @@ const content = {
       },
       {
         heading: "Wat wij opslaan",
-        body: "We slaan momenteel één item op in je browser: je cookievoorkeur (geaccepteerd of geweigerd). Dit wordt opgeslagen in localStorage zodat we niet bij elk bezoek opnieuw om je voorkeur hoeven te vragen. Dit is geen tracking-cookie en verlaat je apparaat niet.",
+        body: "We slaan hooguit twee dingen op in je browser: je keuze in de cookiebanner (geaccepteerd of geweigerd) en de taal die je kiest. Beide staan in localStorage, zodat we het niet bij elk bezoek opnieuw hoeven te vragen. Het zijn geen trackingcookies en ze worden niet naar ons gestuurd.",
       },
       {
         heading: "Analytics en tracking",
@@ -57,7 +57,7 @@ const content = {
       },
       {
         heading: "Jouw keuzes",
-        body: "Je kunt je browseropslag op elk moment wissen via de instellingen van je browser. Hierdoor wordt je cookievoorkeur gereset en verschijnt de cookiebanner bij je volgende bezoek opnieuw. Je kunt ook niet-essentiële cookies weigeren via de banner onderaan de pagina.",
+        body: "Je kunt je browseropslag op elk moment wissen via de instellingen van je browser. Hierdoor worden je taal en cookievoorkeur gewist en verschijnt de cookiebanner bij je volgende bezoek opnieuw. Je kunt ook niet-essentiële cookies weigeren via de banner onderaan de pagina.",
       },
       {
         heading: "Contact",

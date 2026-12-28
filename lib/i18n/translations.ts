@@ -14,7 +14,7 @@ export const translations = {
       headline1: "Train smarter.",
       headline2: "Race faster.",
       subline:
-        "Training plans that adapt to how your week actually goes. For runners, triathletes and Hyrox athletes. Synced with Garmin and Apple Health.",
+        "Training plans that fit your week and adapt to how it actually goes. For runners, triathletes, cyclists and Hyrox athletes. Works with Garmin and Apple Health.",
       appStoreLabel: "Download on the",
       appStoreName: "App Store",
       viewFeatures: "View all features →",
@@ -53,58 +53,121 @@ export const translations = {
         "No separate trackers, no spreadsheets. Phasr combines planning, data and coaching in one place.",
       items: [
         {
-          title: "Disciplines",
-          subtitle: "Running · Triathlon · Hyrox",
+          title: "Fits your week",
+          subtitle: "Your days · Your number of workouts",
           description:
-            "Specific plans per sport. From 5K beginner to Ironman and Hyrox open. Every plan is tailored to your goal and level.",
+            "Choose how many workouts you want per week, which days you can train and for how long. Phasr spreads them out with rest in between, keeps your key sessions and tells you honestly what fewer workouts mean for your goal.",
         },
         {
-          title: "Sync",
-          subtitle: "Garmin · Apple Health",
+          title: "Adapts with you",
+          subtitle: "Suggestions · You decide",
           description:
-            "Workouts sync automatically in the background. HRV, resting heart rate, VO2max and training load are tracked with 14-day charts and zone indicators, so you always know how your body is responding.",
+            "Busy week and a few workouts skipped? Shift your plan by a week with one tap. Three strong weeks? Phasr suggests more volume. Nothing changes until you say so.",
         },
         {
-          title: "Planning",
-          subtitle: "Smart · Adaptive · Personal",
+          title: "With or without a race",
+          subtitle: "Race plan · Stay fit · Keep improving",
           description:
-            "Enter your race date and Phasr builds backwards. Periodization, tapering and recovery weeks scheduled around your availability. Missed two sessions? The plan shifts by a week. Three strong weeks? Get a volume bump suggestion.",
+            "Enter your race date and Phasr plans build weeks, recovery weeks and a taper towards it. No race? Choose an ongoing plan that keeps you fit or grows step by step, based on what you actually did.",
+        },
+        {
+          title: "Training load explained",
+          subtitle: "Form · Fatigue · Fitness",
+          description:
+            "See your form (TSB), fatigue (ATL) and fitness (CTL) over the last 30 days, next to HRV, resting heart rate and VO2max. With a plain explanation of what each number means for you.",
+        },
+        {
+          title: "Garmin and Apple Health",
+          subtitle: "Plan to your watch · Workouts back",
+          description:
+            "Send the coming week to your Garmin with one tap. Completed workouts come in through Apple Health and link to your plan. If Garmin Connect and Strava both save the same run, Phasr shows it once.",
+        },
+        {
+          title: "iPhone and iPad",
+          subtitle: "Synced through your own iCloud",
+          description:
+            "Check off a workout on your iPhone and your iPad knows. Your plan syncs through your own iCloud, while your Apple Health data stays out of that sync. No account needed, no tracking.",
         },
       ],
+    },
+    screens: {
+      eyebrow: "In the app",
+      heading1: "Your plan,",
+      heading2: "clear at a glance",
+      items: [
+        {
+          id: "plan",
+          title: "Every week in view",
+          text: "Phase, workouts, time and distance per week, all the way to race day.",
+        },
+        {
+          id: "workout",
+          title: "Know what to do",
+          text: "Goal, heart rate zone and target pace for every workout, with notes from the coach.",
+        },
+        {
+          id: "suggestions",
+          title: "A plan that moves along",
+          text: "Phasr suggests a change when it makes sense. You apply or dismiss it.",
+        },
+        {
+          id: "load",
+          title: "Understand your form",
+          text: "Your training load over 30 days, explained in plain language.",
+        },
+      ],
+      ipadTitle: "More room on iPad",
+      ipadText:
+        "Your plan and the workout you pick, side by side. Phasr also uses the large inner screen of iPhone Duo.",
+      note: "Screenshots show sample data.",
     },
     disciplines: {
       eyebrow: "Disciplines",
       heading1: "Your sport,",
       heading2: "your plan",
-      subline: "Phasr is built for three specific sports, not a generic fitness app.",
+      subline: "Phasr is built for endurance sports and Hyrox, not a generic fitness app.",
       startWith: "Start with",
       items: [
         {
           id: "running",
           label: "Running",
           emoji: "🏃",
-          headline: "From 5K to marathon",
+          headline: "From 5K to ultra",
           description:
-            "Phasr generates a training plan based on your current level, target distance and race date. Your workouts sync automatically via Garmin Connect and Apple Health.",
+            "A plan based on your level, distance, race date and target time. Don't know your threshold pace? Phasr estimates it from your runs in Apple Health or a recent result.",
           features: [
-            "Plans for 5K, 10K, half marathon and marathon",
-            "Zone-based training (Z1–Z5)",
-            "Automatic tapering before your race",
-            "Garmin Connect sync",
+            "Plans for 5K, 10K, half marathon, marathon and ultra",
+            "Heart rate zone and target pace for your workouts",
+            "Recovery weeks and a taper before your race",
+            "Workouts to your Garmin with one tap",
           ],
         },
         {
           id: "triathlon",
           label: "Triathlon",
           emoji: "🏊",
-          headline: "Sprint to Ironman",
+          headline: "Sprint to full distance",
           description:
-            "Three disciplines, one plan. Phasr balances swimming, cycling and running based on your weakest discipline and race format. Completed workouts sync via Garmin Connect and Apple Health.",
+            "Three disciplines, one plan. Phasr spreads swimming, cycling and running over your week, on the days you can do each sport.",
           features: [
-            "Sprint, Olympic, 70.3 and full Ironman plans",
-            "Garmin Connect sync",
-            "Discipline balance based on your weaknesses",
-            "Brick workouts and race-pace sessions",
+            "Sprint, Quarter, Olympic, 70.3 and full distance",
+            "Set which sport you can do on which day",
+            "Brick workouts: straight from the bike into a run",
+            "Two workouts on one day fit within the time you have",
+          ],
+        },
+        {
+          id: "cycling",
+          label: "Cycling",
+          emoji: "🚴",
+          headline: "From 50 km to Gran Fondo",
+          description:
+            "Build towards your ride with long endurance rides and focused intervals. Know your FTP? Add it to your profile.",
+          features: [
+            "Plans for 50 km, 100 km and Gran Fondo",
+            "FTP intervals and long rides",
+            "Recovery weeks and a taper before your event",
+            "Workouts to your Garmin with one tap",
           ],
         },
         {
@@ -113,12 +176,12 @@ export const translations = {
           emoji: "⚡",
           headline: "Built for Hyrox",
           description:
-            "The first specific Hyrox training plan in an app. Phasr trains you on all eight rox stations and the 1km running intervals. Built based on the most common weaknesses of Hyrox athletes.",
+            "Strength, conditioning and running in one plan, with workouts built around the Hyrox stations and the 1 km runs in between.",
           features: [
-            "Station-specific strength sessions (SkiErg, Sled, Burpees...)",
-            "Running conditioning for the 8×1km",
-            "Open and Pro category plans",
-            "Peak week protocol for race day",
+            "Conditioning with SkiErg, sled, wall balls and burpees",
+            "Strength for sled, farmers carry and lunges",
+            "Race simulations from intermediate level",
+            "Recovery weeks and a taper before race day",
           ],
         },
       ],
@@ -178,28 +241,44 @@ export const translations = {
       contactText: "Other question?",
       items: [
         {
-          q: "Is Phasr really free?",
-          a: "Yes. Phasr is completely free: plan generation for running, triathlon and Hyrox, Garmin sync, Apple Health integration, weekly planning and the adaptive engine that adjusts your plan as life gets in the way.",
+          q: "Is Phasr free?",
+          a: "Yes, Phasr is currently free, without ads. You get training plans, plan suggestions, training load, Garmin and Apple Health. We may add a paid version later.",
         },
         {
-          q: "How does Garmin sync work?",
-          a: "Connect your Garmin account once via Garmin Connect. Phasr sends your scheduled workouts directly to your Garmin device. Health metrics like HRV, VO2max and resting heart rate are read from Apple Health.",
+          q: "How does Garmin work with Phasr?",
+          a: "Sign in to Garmin Connect once in Phasr. With one tap, Phasr puts the coming week in your Garmin calendar, and from there it goes to your watch. To bring completed workouts back, turn on Apple Health in the Garmin Connect app. Phasr then reads them from Apple Health.",
         },
         {
           q: "Does Phasr work without a Garmin watch?",
-          a: "Yes. Phasr works with Apple Health. Workouts recorded with an Apple Watch or iPhone automatically appear in Phasr. A Garmin is not required.",
+          a: "Yes. Workouts you record with an Apple Watch or another app that saves to Apple Health also appear in Phasr. You can also check off workouts yourself.",
+        },
+        {
+          q: "I use Garmin and Strava. Do I see everything twice?",
+          a: "No. If both save the same workout to Apple Health, Phasr shows it once and keeps the most complete version. Your training load counts it once too.",
+        },
+        {
+          q: "Do I need a race to train with Phasr?",
+          a: "No. Choose Stay fit to keep your training load steady, or Keep improving to grow step by step. For a race plan, Phasr needs at least 6 weeks of preparation.",
+        },
+        {
+          q: "What if I miss a workout?",
+          a: "No problem. A workout you didn't do simply turns grey. If you miss a few in a row, Phasr suggests shifting your plan by a week. You can also move a workout yourself or lower the number of workouts per week.",
         },
         {
           q: "Can I follow multiple training plans at the same time?",
-          a: "Currently Phasr supports one active training plan at a time. The triathlon plan already combines swimming, cycling and running in one schedule.",
+          a: "No, Phasr supports one active plan at a time. A triathlon plan already combines swimming, cycling and running in one schedule.",
         },
         {
-          q: "Which iPhone does Phasr support?",
-          a: "Phasr requires iOS 16 or higher. That includes the iPhone 8 and newer.",
+          q: "Which iPhone and iPad does Phasr support?",
+          a: "Phasr requires iOS 26.2 or iPadOS 26.2 or later. On iPhone, that means iPhone 11 or newer, or iPhone SE (2nd generation) or newer. Phasr makes use of the larger screens of iPad and iPhone Duo.",
+        },
+        {
+          q: "What happens to my data?",
+          a: "Your plan and progress sync through your own iCloud, which we can't access. Phasr reads your Apple Health data on your device and does not send it to us or sync it through iCloud. There is no tracking in the app. Read more in our privacy policy.",
         },
         {
           q: "How does Phasr differ from apps like TrainingPeaks or Garmin Coach?",
-          a: "Phasr is built for the recreational but serious athlete who doesn't want to pay for a coach. Where TrainingPeaks leaves you to figure out TSS and ATL yourself, Phasr explains every metric in plain language, from training load (TSB, ATL, CTL) to health trends like HRV and VO2max. A clear plan that adapts to your schedule and recovery.",
+          a: "Phasr is made for recreational but serious athletes without a personal coach. You get a plan that fits the days you have, for running, triathlon, cycling or Hyrox. Numbers like form, fatigue and fitness come with a plain explanation, so you know what to do with them.",
         },
       ],
     },
@@ -214,7 +293,6 @@ export const translations = {
       },
       companyLinks: [
         { href: "/about", label: "About us" },
-        { href: "/blog", label: "Blog" },
         { href: "mailto:support@gophasr.com", label: "Contact" },
       ],
       legalLinks: [
@@ -225,7 +303,7 @@ export const translations = {
       rights: "All rights reserved.",
     },
     cookieBanner: {
-      text: "We use cookies to improve your experience.",
+      text: "This website has no tracking. We only store your language and this choice in your browser.",
       accept: "Accept",
       decline: "Decline",
     },
@@ -244,7 +322,7 @@ export const translations = {
       headline1: "Train smarter.",
       headline2: "Race faster.",
       subline:
-        "Trainingsplannen die zich aanpassen aan hoe jouw week echt verloopt. Voor hardlopers, triatleten en Hyrox-atleten. Gesynchroniseerd met Garmin en Apple Health.",
+        "Trainingsplannen die in je week passen en meebewegen met hoe die echt verloopt. Voor hardlopers, triatleten, fietsers en Hyrox-atleten. Werkt met Garmin en Apple Health.",
       appStoreLabel: "Download in de",
       appStoreName: "App Store",
       viewFeatures: "Bekijk alle features →",
@@ -283,72 +361,135 @@ export const translations = {
         "Geen losse trackers, geen spreadsheets. Phasr combineert planning, data en coaching op één plek.",
       items: [
         {
-          title: "Disciplines",
-          subtitle: "Hardlopen · Triathlon · Hyrox",
+          title: "Past in je week",
+          subtitle: "Jouw dagen · Jouw aantal trainingen",
           description:
-            "Specifieke plannen per sport. Van 5K-beginner tot Ironman en Hyrox open. Elk plan is afgestemd op jouw doel en niveau.",
+            "Kies hoeveel trainingen je per week wilt doen, op welke dagen je kunt en hoelang. Phasr verdeelt ze met rust ertussen, houdt je belangrijkste trainingen erin en zegt eerlijk wat minder trainen betekent voor je doel.",
         },
         {
-          title: "Sync",
-          subtitle: "Garmin · Apple Health",
+          title: "Beweegt met je mee",
+          subtitle: "Voorstellen · Jij beslist",
           description:
-            "Workouts worden automatisch op de achtergrond gesynchroniseerd. HRV, rusthartslag, VO2max en trainingsbelasting worden bijgehouden met 14-daagse grafieken en zone-indicatoren, zodat je altijd weet hoe je lichaam reageert.",
+            "Drukke week en een paar trainingen overgeslagen? Schuif je plan met één tik een week op. Drie sterke weken? Phasr stelt meer volume voor. Er verandert niets zonder jouw akkoord.",
         },
         {
-          title: "Planning",
-          subtitle: "Slim · Adaptief · Persoonlijk",
+          title: "Met of zonder race",
+          subtitle: "Raceplan · Fit blijven · Beter worden",
           description:
-            "Geef je racedag op en Phasr bouwt achteruit. Periodisering, tapering en herstelweken ingepland rond jouw beschikbaarheid. Twee sessies gemist? Het plan schuift een week op. Drie sterke weken? Krijg een voorstel voor meer volume.",
+            "Geef je racedatum op en Phasr plant opbouwweken, herstelweken en een taper ernaartoe. Geen race? Kies een doorlopend plan dat je fit houdt of stap voor stap groeit, op basis van wat je echt hebt gedaan.",
+        },
+        {
+          title: "Trainingsbelasting uitgelegd",
+          subtitle: "Vorm · Vermoeidheid · Fitheid",
+          description:
+            "Bekijk je vorm (TSB), vermoeidheid (ATL) en fitheid (CTL) over de afgelopen 30 dagen, naast HRV, rusthartslag en VO2max. Met een duidelijke uitleg van wat elk getal voor jou betekent.",
+        },
+        {
+          title: "Garmin en Apple Health",
+          subtitle: "Plan naar je horloge · Workouts terug",
+          description:
+            "Stuur de komende week met één tik naar je Garmin. Voltooide workouts komen binnen via Apple Health en worden aan je plan gekoppeld. Slaan Garmin Connect en Strava dezelfde run op, dan toont Phasr hem één keer.",
+        },
+        {
+          title: "iPhone en iPad",
+          subtitle: "Gesynchroniseerd via je eigen iCloud",
+          description:
+            "Vink een training af op je iPhone en je iPad weet het ook. Je plan synchroniseert via je eigen iCloud, je gegevens uit Apple Health blijven buiten die synchronisatie. Geen account nodig, geen tracking.",
         },
       ],
+    },
+    screens: {
+      eyebrow: "In de app",
+      heading1: "Je plan,",
+      heading2: "in één oogopslag",
+      items: [
+        {
+          id: "plan",
+          title: "Elke week in beeld",
+          text: "Fase, trainingen, tijd en afstand per week, tot en met je racedag.",
+        },
+        {
+          id: "workout",
+          title: "Weet wat je moet doen",
+          text: "Doel, hartslagzone en doeltempo bij elke training, met uitleg van de coach.",
+        },
+        {
+          id: "suggestions",
+          title: "Een plan dat meebeweegt",
+          text: "Phasr doet een voorstel als dat zinvol is. Jij past het toe of negeert het.",
+        },
+        {
+          id: "load",
+          title: "Begrijp je vorm",
+          text: "Je trainingsbelasting over 30 dagen, in gewone taal uitgelegd.",
+        },
+      ],
+      ipadTitle: "Meer ruimte op iPad",
+      ipadText:
+        "Je plan en de gekozen training naast elkaar. Phasr gebruikt ook het grote binnenscherm van iPhone Duo.",
+      note: "De schermafbeeldingen tonen voorbeeldgegevens.",
     },
     disciplines: {
       eyebrow: "Disciplines",
       heading1: "Jouw sport,",
       heading2: "jouw plan",
-      subline: "Phasr is gebouwd voor drie specifieke sporten, geen generieke fitnessapp.",
+      subline: "Phasr is gebouwd voor duursport en Hyrox, geen generieke fitnessapp.",
       startWith: "Start met",
       items: [
         {
-          id: "hardlopen",
+          id: "running",
           label: "Hardlopen",
           emoji: "🏃",
-          headline: "Van 5K tot marathon",
+          headline: "Van 5K tot ultra",
           description:
-            "Phasr genereert een trainingsplan op basis van jouw huidige niveau, doelafstand en racedatum. Je workouts synchroniseren automatisch via Garmin Connect en Apple Health.",
+            "Een plan op basis van je niveau, afstand, racedatum en doeltijd. Ken je je drempeltempo niet? Phasr schat het op basis van je runs in Apple Health of een recente uitslag.",
           features: [
-            "Plannen voor 5K, 10K, halve marathon en marathon",
-            "Zone-gebaseerde training (Z1–Z5)",
-            "Automatische tapering voor je race",
-            "Garmin Connect sync",
+            "Plannen voor 5K, 10K, halve marathon, marathon en ultra",
+            "Hartslagzone en doeltempo bij je trainingen",
+            "Herstelweken en een taper voor je race",
+            "Trainingen met één tik naar je Garmin",
           ],
         },
         {
           id: "triathlon",
           label: "Triathlon",
           emoji: "🏊",
-          headline: "Sprint tot Ironman",
+          headline: "Van sprint tot hele afstand",
           description:
-            "Drie disciplines, één plan. Phasr balanceert zwemmen, fietsen en hardlopen op basis van jouw zwakste discipline en je raceformaat. Voltooide workouts synchroniseren via Garmin Connect en Apple Health.",
+            "Drie disciplines, één plan. Phasr verdeelt zwemmen, fietsen en hardlopen over je week, op de dagen dat je die sport kunt doen.",
           features: [
-            "Sprint, Olympic, 70.3 en full Ironman plannen",
-            "Garmin Connect sync",
-            "Discipline-balans op basis van je zwaktes",
-            "Brick-workouts en race-pace sessions",
+            "Sprint, kwart, olympisch, 70.3 en hele afstand",
+            "Stel per dag in welke sport je kunt doen",
+            "Brick-trainingen: direct van de fiets de loop in",
+            "Twee trainingen op één dag passen binnen je beschikbare tijd",
+          ],
+        },
+        {
+          id: "cycling",
+          label: "Fietsen",
+          emoji: "🚴",
+          headline: "Van 50 km tot Gran Fondo",
+          description:
+            "Bouw op naar je tocht met lange duurritten en gerichte intervallen. Weet je je FTP? Vul die in bij je profiel.",
+          features: [
+            "Plannen voor 50 km, 100 km en Gran Fondo",
+            "FTP-intervallen en lange ritten",
+            "Herstelweken en een taper voor je tocht",
+            "Trainingen met één tik naar je Garmin",
           ],
         },
         {
           id: "hyrox",
           label: "Hyrox",
           emoji: "⚡",
-          headline: "Built for Hyrox",
+          headline: "Gebouwd voor Hyrox",
           description:
-            "Het eerste specifieke Hyrox-trainingsplan in een app. Phasr traint je op de acht rox-stations én de 1km hardloopintervals. Gebouwd op basis van de meest voorkomende zwaktes van Hyrox-atleten.",
+            "Kracht, conditie en hardlopen in één plan, met trainingen rond de Hyrox-stations en de runs van 1 km ertussen.",
           features: [
-            "Station-specifieke krachtsessies (SkiErg, Sled, Burpees...)",
-            "Running-conditionering voor de 8×1km",
-            "Open en Pro categorieplannen",
-            "Peakweek protocol voor racedag",
+            "Conditietraining met SkiErg, sled, wall balls en burpees",
+            "Kracht voor sled, farmers carry en lunges",
+            "Racesimulaties vanaf gemiddeld niveau",
+            "Herstelweken en een taper voor je racedag",
           ],
         },
       ],
@@ -408,28 +549,44 @@ export const translations = {
       contactText: "Andere vraag?",
       items: [
         {
-          q: "Is Phasr echt gratis?",
-          a: "Ja. Phasr is volledig gratis: plan-generatie voor hardlopen, triathlon en Hyrox, Garmin-sync, Apple Health-integratie, weekplanning en de adaptive engine die je plan bijschaaft als het leven tegenwerkt.",
+          q: "Is Phasr gratis?",
+          a: "Ja, Phasr is op dit moment gratis en zonder advertenties. Je krijgt trainingsplannen, planvoorstellen, trainingsbelasting, Garmin en Apple Health. Later komt er misschien een betaalde versie bij.",
         },
         {
-          q: "Hoe werkt de Garmin-synchronisatie?",
-          a: "Verbind je Garmin-account eenmalig via Garmin Connect. Phasr stuurt geplande workouts rechtstreeks naar je Garmin-apparaat. Gezondheidsmetingen zoals HRV, VO2max en rusthartslag worden gelezen vanuit Apple Health.",
+          q: "Hoe werkt Garmin met Phasr?",
+          a: "Log in Phasr één keer in bij Garmin Connect. Met één tik zet Phasr de komende week in je Garmin-agenda, en van daaruit gaat die naar je horloge. Wil je voltooide workouts terugzien? Zet dan Apple Health aan in de Garmin Connect-app. Phasr leest ze daarna uit Apple Health.",
         },
         {
           q: "Werkt Phasr ook zonder Garmin-horloge?",
-          a: "Ja. Phasr werkt met Apple Health. Workouts opgenomen met een Apple Watch of iPhone verschijnen automatisch in Phasr. Een Garmin is geen vereiste.",
+          a: "Ja. Workouts die je opneemt met een Apple Watch of een andere app die naar Apple Health schrijft, verschijnen ook in Phasr. Je kunt trainingen ook zelf afvinken.",
+        },
+        {
+          q: "Ik gebruik Garmin en Strava. Zie ik dan alles dubbel?",
+          a: "Nee. Slaan ze allebei dezelfde workout op in Apple Health, dan toont Phasr hem één keer en houdt de meest complete versie. Ook je trainingsbelasting telt hem één keer.",
+        },
+        {
+          q: "Heb ik een race nodig om met Phasr te trainen?",
+          a: "Nee. Kies Fit blijven om je trainingsbelasting gelijk te houden, of Beter worden om stap voor stap te groeien. Voor een raceplan heeft Phasr minimaal 6 weken voorbereiding nodig.",
+        },
+        {
+          q: "Wat als ik een training mis?",
+          a: "Geen probleem. Een training die je niet hebt gedaan, wordt gewoon grijs. Mis je er een paar achter elkaar, dan stelt Phasr voor om je plan een week op te schuiven. Je kunt een training ook zelf verplaatsen of minder trainingen per week kiezen.",
         },
         {
           q: "Kan ik meerdere trainingsplannen tegelijk volgen?",
-          a: "Momenteel ondersteunt Phasr één actief trainingsplan tegelijk. Het triatlonplan combineert zwemmen, fietsen en hardlopen al in één schema.",
+          a: "Nee, Phasr ondersteunt één actief plan tegelijk. Een triathlonplan combineert zwemmen, fietsen en hardlopen al in één schema.",
         },
         {
-          q: "Op welke iPhone werkt Phasr?",
-          a: "Phasr vereist iOS 16 of hoger. Dat omvat de iPhone 8 en nieuwer.",
+          q: "Op welke iPhone en iPad werkt Phasr?",
+          a: "Phasr vereist iOS 26.2 of iPadOS 26.2 of nieuwer. Voor iPhone betekent dat een iPhone 11 of nieuwer, of een iPhone SE (2e generatie) of nieuwer. Phasr benut ook de grotere schermen van iPad en iPhone Duo.",
+        },
+        {
+          q: "Wat gebeurt er met mijn gegevens?",
+          a: "Je plan en voortgang synchroniseren via je eigen iCloud, waar wij niet bij kunnen. Phasr leest je gegevens uit Apple Health op je toestel, stuurt ze niet naar ons en synchroniseert ze niet via iCloud. Er zit geen tracking in de app. Meer lees je in ons privacybeleid.",
         },
         {
           q: "Hoe verschilt Phasr van apps zoals TrainingPeaks of Garmin Coach?",
-          a: "Phasr is gebouwd voor de recreatieve maar serieuze atleet die geen coach wil betalen. Waar TrainingPeaks je laat uitzoeken wat TSS en ATL betekenen, legt Phasr elke meting in duidelijke taal uit, van trainingsbelasting (TSB, ATL, CTL) tot gezondheidsmetingen als HRV en VO2max. Een helder plan dat zich aanpast aan jouw schema en herstel.",
+          a: "Phasr is gemaakt voor recreatieve maar serieuze sporters zonder eigen coach. Je krijgt een plan dat past bij de dagen die je hebt, voor hardlopen, triathlon, fietsen of Hyrox. Getallen als vorm, vermoeidheid en fitheid krijgen een duidelijke uitleg, zodat je weet wat je ermee kunt.",
         },
       ],
     },
@@ -444,7 +601,6 @@ export const translations = {
       },
       companyLinks: [
         { href: "/over", label: "Over ons" },
-        { href: "/blog", label: "Blog" },
         { href: "mailto:support@gophasr.com", label: "Contact" },
       ],
       legalLinks: [
@@ -455,7 +611,7 @@ export const translations = {
       rights: "Alle rechten voorbehouden.",
     },
     cookieBanner: {
-      text: "We gebruiken cookies om je ervaring te verbeteren.",
+      text: "Deze website heeft geen tracking. We bewaren alleen je taal en deze keuze in je browser.",
       accept: "Accepteren",
       decline: "Weigeren",
     },

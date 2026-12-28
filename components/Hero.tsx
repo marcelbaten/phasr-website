@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
+import PhoneFrame from "@/components/PhoneFrame";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 export default function Hero() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
 
   return (
     <section
@@ -87,19 +87,7 @@ export default function Hero() {
           {/* Right: real app screenshot */}
           <div className="flex justify-center lg:justify-end">
             <div className="relative">
-              {/* Phone frame */}
-              <div className="w-[280px] h-[580px] bg-[#1a1a1a] rounded-[44px] border-2 border-white/10 shadow-2xl relative overflow-hidden">
-                <Image
-                  src="/app-screenshot.png"
-                  alt="Phasr dashboard"
-                  fill
-                  className="object-cover object-top rounded-[42px]"
-                  sizes="280px"
-                  priority
-                />
-                {/* Dynamic Island overlay */}
-                <div className="absolute top-3 left-1/2 -translate-x-1/2 w-24 h-7 bg-black rounded-full z-10" />
-              </div>
+              <PhoneFrame src={`/screens/iphone-dashboard-${locale}.webp`} alt="Phasr dashboard" priority />
 
               {/* Floating badge */}
               <div className="absolute -right-4 top-16 glass rounded-2xl px-4 py-3 shadow-xl">

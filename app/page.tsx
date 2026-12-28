@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import SocialProof from "@/components/SocialProof";
 import Features from "@/components/Features";
+import Screens from "@/components/Screens";
 import DisciplineTabs from "@/components/DisciplineTabs";
 // Pricing and AICoachTeaser are temporarily hidden until the monetisation
 // model is decided. The adaptive engine that was teased as AI Coach now
@@ -19,6 +20,7 @@ export default function Home() {
       <Hero />
       <SocialProof />
       <Features />
+      <Screens />
       <DisciplineTabs />
       <FAQ />
       <Footer />

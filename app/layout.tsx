@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import CookieBanner from "@/components/CookieBanner";
 import { LanguageProvider } from "@/lib/i18n/LanguageContext";
 
+// Wordt bij het bouwen opgehaald en vanaf onze eigen site geserveerd, dus de
+// browser van de bezoeker maakt geen verbinding met Google.
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+
 export const metadata: Metadata = {
   title: "Phasr – Train smarter. Race faster.",
   description:
-    "Phasr is the training app for runners, triathletes and Hyrox athletes. Smart training plans, Garmin sync, Apple Health integration and AI coaching.",
+    "Phasr is the training app for runners, triathletes, cyclists and Hyrox athletes. Training plans that fit your week and adapt with you, with Garmin and Apple Health.",
   keywords: [
     "trainingsplan hardlopen app",
     "triathlon app garmin",
@@ -14,12 +19,12 @@ export const metadata: Metadata = {
     "triathlon training app",
     "run training plan",
   ],
-  metadataBase: new URL("https://phasr.app"),
+  metadataBase: new URL("https://www.gophasr.com"),
   openGraph: {
     title: "Phasr – Train smarter. Race faster.",
     description:
-      "Smart training plans for runners, triathletes and Hyrox athletes. Garmin sync & Apple Health included.",
-    url: "https://phasr.app",
+      "Training plans that fit your week and adapt with you. For running, triathlon, cycling and Hyrox.",
+    url: "https://www.gophasr.com",
     siteName: "Phasr",
     images: [
       {
@@ -29,14 +34,14 @@ export const metadata: Metadata = {
         alt: "Phasr – Train smarter. Race faster.",
       },
     ],
-    locale: "nl_NL",
+    locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Phasr – Train smarter. Race faster.",
     description:
-      "Smart training plans for runners, triathletes and Hyrox athletes.",
+      "Training plans that fit your week and adapt with you. For running, triathlon, cycling and Hyrox.",
     images: ["/og-image.png"],
   },
   robots: {
@@ -52,14 +57,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={inter.variable}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -67,7 +66,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "MobileApplication",
               name: "Phasr",
-              operatingSystem: "iOS",
+              operatingSystem: "iOS 26.2 or later",
               applicationCategory: "HealthApplication",
               offers: {
                 "@type": "Offer",
@@ -75,7 +74,7 @@ export default function RootLayout({
                 priceCurrency: "EUR",
               },
               description:
-                "Smart training plans for runners, triathletes and Hyrox athletes with Garmin sync and Apple Health integration.",
+                "Training plans for runners, triathletes, cyclists and Hyrox athletes that fit your week and adapt with you. Works with Garmin and Apple Health.",
             }),
           }}
         />

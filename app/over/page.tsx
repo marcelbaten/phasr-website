@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: "Over ons – Phasr",
     description:
       "Gebouwd door atleten, voor atleten. Het verhaal achter Phasr.",
-    url: "https://phasr.app/over",
+    url: "https://www.gophasr.com/over",
   },
 };
 
@@ -94,12 +94,12 @@ export default function OverPage() {
             {
               icon: "🎯",
               title: "Specifiek, niet generiek",
-              text: "Phasr is gebouwd voor hardlopers, triatleten en Hyrox atleten. Niet voor iedereen, niet voor alles.",
+              text: "Phasr is gebouwd voor hardlopers, triatleten, fietsers en Hyrox-atleten. Niet voor iedereen, niet voor alles.",
             },
             {
               icon: "💶",
               title: "Betaalbaar",
-              text: "Een goed trainingsplan hoeft niet evenveel te kosten als een personal coach. De kern van Phasr is gratis, voor altijd.",
+              text: "Een goed trainingsplan hoeft niet evenveel te kosten als een personal coach. Phasr is op dit moment gratis.",
             },
           ].map((v) => (
             <div
@@ -123,7 +123,7 @@ export default function OverPage() {
         {/* CTA */}
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-            href="https://apps.apple.com/app/phasr"
+            href="https://apps.apple.com/us/app/phasr-endurance-coach/id6761650788"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-white font-semibold px-6 py-3 rounded-full transition-colors glow"

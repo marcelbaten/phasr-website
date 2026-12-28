@@ -23,6 +23,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     if (stored === "en" || stored === "nl") setLocaleState(stored);
   }, []);
 
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
   const setLocale = (l: Locale) => {
     setLocaleState(l);
     localStorage.setItem("phasr-locale", l);

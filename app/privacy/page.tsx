@@ -4,72 +4,199 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
-const content = {
+type Section = { heading: string; body: string[]; list?: string[] };
+type Policy = { title: string; updated: string; sections: Section[] };
+
+const content: Record<"en" | "nl", Policy> = {
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: March 2026",
+    updated: "Last updated: December 28, 2026",
     sections: [
       {
+        heading: "In short",
+        body: [
+          "Phasr has no account, no ads and no tracking. We do not run a server that receives your training data, and we cannot see your plan, your workouts or your health data.",
+        ],
+        list: [
+          "Your health data from Apple Health is not sent to us and is not part of the iCloud sync.",
+          "Your plan and progress sync through your own iCloud, if you use iCloud.",
+          "If you connect Garmin, your planned workouts go from your device to your Garmin account.",
+        ],
+      },
+      {
         heading: "Who we are",
-        body: "Phasr is a training app for runners, triathletes, and Hyrox athletes, operated from the Netherlands. Questions about this policy? Email us at support@gophasr.com.",
+        body: [
+          "Phasr is a training app for runners, triathletes, cyclists and Hyrox athletes, operated from the Netherlands. This policy covers the Phasr app and the website gophasr.com. Questions? Email us at support@gophasr.com.",
+        ],
       },
       {
-        heading: "What data we collect",
-        body: "We collect your email address when you sign up for the AI Coach waitlist. We do not collect any other personal data through our website.",
+        heading: "Apple Health",
+        body: [
+          "If you give permission, Phasr reads data from Apple Health. You choose which types to share, and you can change this at any time in the Health app or the Settings app. Phasr only reads and never writes to Apple Health.",
+          "Phasr can ask for: workouts, distance, speed, power, FTP, active energy, heart rate, resting heart rate, heart rate variability (HRV), VO2max, weight, BMI, sleep, steps and flights climbed.",
+          "We use this data to link completed workouts to your plan, calculate your training load, estimate your threshold pace and show your health trends. This happens on your device. We never use health data for advertising and never sell or share it.",
+          "Workouts, measurements, VO2max and weight from Apple Health are stored on your device and are not included in Phasr's iCloud sync. If you use iCloud Backup or back up your device to a computer, that backup may contain the data Phasr stores on your device. Apple's terms and settings apply to those backups.",
+        ],
       },
       {
-        heading: "Why we collect it",
-        body: "We use your email address solely to notify you when the AI Coach feature becomes available. The legal basis for processing is your consent (Article 6(1)(a) GDPR).",
+        heading: "Your plan and iCloud",
+        body: [
+          "If you are signed in to iCloud, Phasr syncs your plan between your devices through the private iCloud database that belongs to your Apple Account. Apple stores this data for you. We have no access to it. Without iCloud, the data stays on your device. This data consists of:",
+        ],
+        list: [
+          "Your profile: name, sport, level, available days, and your threshold pace or FTP, including a pace that Phasr estimated and you accepted.",
+          "Your goal, your training plan and which workouts you completed or missed.",
+          "What you enter yourself about a workout, such as duration, distance, effort and how it felt.",
+          "Suggestions for your plan and what you did with them.",
+          "Technical references, such as the ID of a workout sent to Garmin or of an activity you removed or unlinked in Phasr.",
+        ],
       },
       {
-        heading: "How long we keep it",
-        body: "We keep your email address until the AI Coach feature launches and we have notified you, or until you ask us to delete it — whichever comes first.",
+        heading: "Garmin Connect",
+        body: [
+          "Connecting Garmin is optional. You sign in on Garmin's own page inside the app. Phasr does not read or store your password. Your sign-in session and your Garmin display name are stored on your device.",
+          "When you sync, your device sends your planned workouts to your Garmin Connect account: name, date, steps, duration, distance and targets such as pace. Phasr does not send health data from Apple Health to Garmin and does not retrieve health data or activities from Garmin. Completed Garmin workouts only reach Phasr through Apple Health, if you turn that on in Garmin Connect.",
+          "You can remove the workouts Phasr sent and disconnect Garmin at any time in the app. Garmin's own privacy policy applies to what is stored in your Garmin account.",
+        ],
       },
       {
-        heading: "Who we share it with",
-        body: "We use Resend (resend.com) to send transactional emails. Your email address is shared with Resend for this purpose only. Resend is GDPR-compliant and processes data within the EU. We do not sell or share your data with any other parties.",
+        heading: "Notifications, crash reports and TestFlight",
+        body: [
+          "Reminders are created on your device and do not pass through a server of ours.",
+          "The app contains no analytics or advertising software from other companies. If you chose in your device settings to share analytics with app developers, Apple may send us crash reports and usage statistics that do not identify you. If you test Phasr through TestFlight, Apple shares your feedback with us, including any screenshots and contact details you send along.",
+        ],
+      },
+      {
+        heading: "This website",
+        body: [
+          "Our website is hosted by Vercel. To deliver the site and keep it secure, Vercel processes technical data such as your IP address and browser type. The legal basis is our legitimate interest in a working and secure website (Article 6(1)(f) GDPR). We use no analytics or tracking cookies. See our cookie policy for what is stored in your browser.",
+          "Did you sign up earlier for the AI Coach waitlist? Then we have your email address, only to let you know when that feature becomes available. The legal basis is your consent (Article 6(1)(a) GDPR). We keep your address until we have notified you or until you ask us to delete it. Sign-ups were delivered to us by Resend, which mainly processes data in the United States under the European Commission's standard contractual clauses.",
+        ],
+      },
+      {
+        heading: "When you email us",
+        body: [
+          "If you email us, we use your address and message to help you. The legal basis is our legitimate interest in answering your question (Article 6(1)(f) GDPR). We delete the conversation when it is no longer needed, or earlier if you ask.",
+        ],
+      },
+      {
+        heading: "Deleting your data",
+        body: ["You control the data in the app:"],
+        list: [
+          "On your device: disconnect Garmin in Phasr first, then delete the app.",
+          "In iCloud: open Settings, tap your name, then iCloud and the storage overview, and delete the data for Phasr.",
+          "At Garmin: choose \"Remove all Phasr workouts\" in Phasr before you disconnect, or delete them in Garmin Connect.",
+          "Waitlist or email: send a message to support@gophasr.com.",
+        ],
       },
       {
         heading: "Your rights",
-        body: "Under the GDPR you have the right to access, correct, or delete your personal data, to object to processing, and to withdraw consent at any time. To exercise any of these rights, email us at support@gophasr.com. We will respond within 30 days.",
+        body: [
+          "Under the GDPR you have the right to access, correct or delete your personal data, to restrict or object to processing, to receive your data, and to withdraw consent at any time. Email us at support@gophasr.com and we will respond within one month. We cannot look up or delete the data in your app or iCloud for you, because we have no access to it.",
+          "If you believe we are not handling your data properly, you can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) at autoriteitpersoonsgegevens.nl.",
+        ],
       },
       {
-        heading: "Complaints",
-        body: "If you believe we are not handling your data properly, you have the right to file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) at autoriteitpersoonsgegevens.nl.",
+        heading: "Changes",
+        body: [
+          "If the way Phasr handles data changes, we update this policy and the date at the top. We announce important changes in the app or on this website.",
+        ],
       },
     ],
   },
   nl: {
     title: "Privacybeleid",
-    updated: "Laatste update: maart 2026",
+    updated: "Laatste update: 28 december 2026",
     sections: [
       {
-        heading: "Wie zijn wij",
-        body: "Phasr is een trainingsapp voor hardlopers, triatleten en Hyrox-atleten, gevestigd in Nederland. Vragen over dit beleid? Stuur een e-mail naar support@gophasr.com.",
+        heading: "In het kort",
+        body: [
+          "Phasr heeft geen account, geen advertenties en geen tracking. We hebben geen server die je trainingsgegevens ontvangt en we kunnen je plan, je trainingen en je gezondheidsgegevens niet zien.",
+        ],
+        list: [
+          "Je gezondheidsgegevens uit Apple Health worden niet naar ons gestuurd en horen niet bij de iCloud-synchronisatie.",
+          "Je plan en voortgang synchroniseren via je eigen iCloud, als je iCloud gebruikt.",
+          "Koppel je Garmin, dan gaan je geplande trainingen van je toestel naar je Garmin-account.",
+        ],
       },
       {
-        heading: "Welke gegevens wij verzamelen",
-        body: "We verzamelen je e-mailadres wanneer je je aanmeldt voor de wachtlijst van de AI Coach. Via onze website verzamelen we verder geen persoonsgegevens.",
+        heading: "Wie wij zijn",
+        body: [
+          "Phasr is een trainingsapp voor hardlopers, triatleten, fietsers en Hyrox-atleten, gevestigd in Nederland. Dit beleid geldt voor de Phasr-app en de website gophasr.com. Vragen? Mail naar support@gophasr.com.",
+        ],
       },
       {
-        heading: "Waarom we dit verzamelen",
-        body: "We gebruiken je e-mailadres uitsluitend om je te informeren zodra de AI Coach-functie beschikbaar is. De rechtsgrondslag voor de verwerking is je toestemming (artikel 6, lid 1, sub a AVG).",
+        heading: "Apple Health",
+        body: [
+          "Als je toestemming geeft, leest Phasr gegevens uit Apple Health. Je kiest zelf welke soorten je deelt en kunt dat altijd aanpassen in de Gezondheid-app of bij Instellingen. Phasr leest alleen en schrijft nooit iets naar Apple Health.",
+          "Phasr kan vragen om: workouts, afstand, snelheid, vermogen, FTP, actieve energie, hartslag, rusthartslag, hartslagvariabiliteit (HRV), VO2max, gewicht, BMI, slaap, stappen en trappen.",
+          "We gebruiken deze gegevens om voltooide workouts aan je plan te koppelen, je trainingsbelasting te berekenen, je drempeltempo te schatten en je gezondheidstrends te tonen. Dat gebeurt op je toestel. We gebruiken gezondheidsgegevens nooit voor advertenties en verkopen of delen ze niet.",
+          "Workouts, metingen, VO2max en gewicht uit Apple Health worden op je toestel bewaard en horen niet bij de iCloud-synchronisatie van Phasr. Gebruik je iCloud-reservekopie of maak je een reservekopie op een computer, dan kunnen de gegevens die Phasr op je toestel bewaart daarin zitten. Voor die reservekopieën gelden de voorwaarden en instellingen van Apple.",
+        ],
       },
       {
-        heading: "Hoe lang we het bewaren",
-        body: "We bewaren je e-mailadres totdat de AI Coach-functie beschikbaar is en we je hebben geïnformeerd, of totdat je ons vraagt het te verwijderen — wat het eerst plaatsvindt.",
+        heading: "Je plan en iCloud",
+        body: [
+          "Ben je ingelogd bij iCloud, dan synchroniseert Phasr je plan tussen je apparaten via de privédatabase in iCloud die bij jouw Apple Account hoort. Apple bewaart deze gegevens voor jou. Wij kunnen er niet bij. Zonder iCloud blijven de gegevens op je toestel. Het gaat om:",
+        ],
+        list: [
+          "Je profiel: naam, sport, niveau, beschikbare dagen en je drempeltempo of FTP, ook als Phasr dat tempo heeft geschat en jij het hebt overgenomen.",
+          "Je doel, je trainingsplan en welke trainingen je hebt gedaan of gemist.",
+          "Wat je zelf invult bij een training, zoals duur, afstand, inspanning en hoe het ging.",
+          "Voorstellen voor je plan en wat je daarmee hebt gedaan.",
+          "Technische verwijzingen, zoals het nummer van een training die naar Garmin is gestuurd of van een activiteit die je in Phasr hebt verwijderd of ontkoppeld.",
+        ],
       },
       {
-        heading: "Met wie we het delen",
-        body: "We gebruiken Resend (resend.com) voor het versturen van e-mails. Je e-mailadres wordt uitsluitend voor dit doel aan Resend doorgegeven. Resend is AVG-compliant en verwerkt gegevens binnen de EU. We verkopen of delen je gegevens niet met andere partijen.",
+        heading: "Garmin Connect",
+        body: [
+          "Garmin koppelen is optioneel. Je logt in op de eigen pagina van Garmin, binnen de app. Phasr leest en bewaart je wachtwoord niet. Je inlogsessie en je Garmin-weergavenaam worden op je toestel bewaard.",
+          "Als je synchroniseert, stuurt je toestel je geplande trainingen naar je Garmin Connect-account: naam, datum, stappen, duur, afstand en doelen zoals tempo. Phasr stuurt geen gezondheidsgegevens uit Apple Health naar Garmin en haalt geen gezondheidsgegevens of activiteiten op bij Garmin. Voltooide Garmin-workouts komen alleen via Apple Health in Phasr, als je dat in Garmin Connect aanzet.",
+          "Je kunt de trainingen die Phasr heeft gestuurd altijd verwijderen en Garmin ontkoppelen in de app. Voor wat er in je Garmin-account staat, geldt het privacybeleid van Garmin.",
+        ],
+      },
+      {
+        heading: "Meldingen, crashrapporten en TestFlight",
+        body: [
+          "Herinneringen worden op je toestel gemaakt en gaan niet via een server van ons.",
+          "In de app zit geen analyse- of advertentiesoftware van andere bedrijven. Heb je in de instellingen van je toestel gekozen om analyses te delen met app-ontwikkelaars, dan kan Apple ons crashrapporten en gebruiksstatistieken sturen die niet naar jou te herleiden zijn. Test je Phasr via TestFlight, dan deelt Apple je feedback met ons, ook de schermafbeeldingen en contactgegevens die je meestuurt.",
+        ],
+      },
+      {
+        heading: "Deze website",
+        body: [
+          "Onze website wordt gehost door Vercel. Om de site te tonen en te beveiligen, verwerkt Vercel technische gegevens zoals je IP-adres en browsertype. De grondslag is ons gerechtvaardigd belang bij een werkende en veilige website (artikel 6, lid 1, sub f AVG). We gebruiken geen analyse- of trackingcookies. In ons cookiebeleid lees je wat er in je browser wordt bewaard.",
+          "Heb je je eerder aangemeld voor de wachtlijst van de AI Coach? Dan hebben we je e-mailadres, alleen om je te laten weten wanneer die functie beschikbaar is. De grondslag is je toestemming (artikel 6, lid 1, sub a AVG). We bewaren je adres totdat we je hebben geïnformeerd of totdat je vraagt om het te verwijderen. Aanmeldingen kwamen bij ons binnen via Resend, dat gegevens vooral in de Verenigde Staten verwerkt op basis van de modelcontractbepalingen van de Europese Commissie.",
+        ],
+      },
+      {
+        heading: "Als je ons mailt",
+        body: [
+          "Mail je ons, dan gebruiken we je adres en bericht om je te helpen. De grondslag is ons gerechtvaardigd belang om je vraag te beantwoorden (artikel 6, lid 1, sub f AVG). We verwijderen het gesprek als het niet meer nodig is, of eerder als je daarom vraagt.",
+        ],
+      },
+      {
+        heading: "Je gegevens verwijderen",
+        body: ["Je beheert de gegevens in de app zelf:"],
+        list: [
+          "Op je toestel: ontkoppel eerst Garmin in Phasr en verwijder daarna de app.",
+          "In iCloud: open Instellingen, tik op je naam, dan op iCloud en het opslagoverzicht, en verwijder de gegevens van Phasr.",
+          "Bij Garmin: kies in Phasr \"Verwijder alle Phasr-workouts\" voordat je ontkoppelt, of verwijder ze in Garmin Connect.",
+          "Wachtlijst of e-mail: stuur een bericht naar support@gophasr.com.",
+        ],
       },
       {
         heading: "Jouw rechten",
-        body: "Op grond van de AVG heb je het recht op inzage, correctie of verwijdering van je persoonsgegevens, het recht om bezwaar te maken tegen verwerking en het recht om je toestemming op elk moment in te trekken. Om een van deze rechten uit te oefenen, stuur je een e-mail naar support@gophasr.com. We reageren binnen 30 dagen.",
+        body: [
+          "Op grond van de AVG heb je recht op inzage, correctie en verwijdering van je persoonsgegevens, op beperking van of bezwaar tegen de verwerking, en op overdracht van je gegevens. Toestemming kun je altijd intrekken. Mail naar support@gophasr.com, dan reageren we binnen een maand. De gegevens in je app of iCloud kunnen we niet voor je opzoeken of verwijderen, omdat we er niet bij kunnen.",
+          "Vind je dat we niet goed met je gegevens omgaan, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens via autoriteitpersoonsgegevens.nl.",
+        ],
       },
       {
-        heading: "Klachten",
-        body: "Als je van mening bent dat we niet correct omgaan met je gegevens, heb je het recht een klacht in te dienen bij de Autoriteit Persoonsgegevens via autoriteitpersoonsgegevens.nl.",
+        heading: "Wijzigingen",
+        body: [
+          "Verandert de manier waarop Phasr met gegevens omgaat, dan passen we dit beleid en de datum bovenaan aan. Belangrijke wijzigingen melden we in de app of op deze website.",
+        ],
       },
     ],
   },
@@ -98,7 +225,18 @@ export default function PrivacyPage() {
               <h2 className="text-white font-bold text-lg mb-3">
                 {section.heading}
               </h2>
-              <p className="text-white/60 leading-relaxed">{section.body}</p>
+              <div className="space-y-4 text-white/60 leading-relaxed">
+                {section.body.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+                {section.list && (
+                  <ul className="list-disc pl-5 space-y-2">
+                    {section.list.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             </div>
           ))}
         </div>

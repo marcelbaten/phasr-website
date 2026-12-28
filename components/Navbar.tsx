@@ -17,11 +17,11 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { href: "#features", label: t.nav.features },
-    { href: "#disciplines", label: t.nav.disciplines },
+    { href: "/#features", label: t.nav.features },
+    { href: "/#disciplines", label: t.nav.disciplines },
     // Pricing link hidden together with the Pricing section while the
     // monetisation model is being reconsidered.
-    { href: "#faq", label: t.nav.faq },
+    { href: "/#faq", label: t.nav.faq },
   ];
 
   return (
@@ -61,7 +61,7 @@ export default function Navbar() {
               </button>
             ))}
           </div>
-          <a href="#download" className="bg-accent hover:bg-accent-hover text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors glow">
+          <a href="/#download" className="bg-accent hover:bg-accent-hover text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors glow">
             {t.nav.download}
           </a>
         </div>
@@ -99,7 +99,7 @@ export default function Navbar() {
               </button>
             ))}
           </div>
-          <a href="#download" className="bg-accent text-white text-sm font-semibold px-4 py-2 rounded-full text-center" onClick={() => setMenuOpen(false)}>
+          <a href="/#download" className="bg-accent text-white text-sm font-semibold px-4 py-2 rounded-full text-center" onClick={() => setMenuOpen(false)}>
             {t.nav.download}
           </a>
         </div>

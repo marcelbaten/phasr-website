@@ -53,10 +53,9 @@ export default function Footer() {
             </p>
             <ul className="space-y-2.5">
               {[
-                ["#features", "Features"],
-                ["#disciplines", "Disciplines"],
-                ["#pricing", "Pricing"],
-                ["#faq", "FAQ"],
+                ["/#features", "Features"],
+                ["/#disciplines", "Disciplines"],
+                ["/#faq", "FAQ"],
               ].map(([href, label]) => (
                 <li key={href}>
                   <a
