@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { openConsent } from "@/components/CookieBanner";
 
 export default function Footer() {
   const { t } = useLanguage();
@@ -104,6 +105,15 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  onClick={openConsent}
+                  className="text-white/40 hover:text-white text-sm transition-colors text-left"
+                >
+                  {t.cookieBanner.settings}
+                </button>
+              </li>
             </ul>
           </div>
         </div>

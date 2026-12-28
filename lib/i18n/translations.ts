@@ -303,7 +303,10 @@ export const translations = {
       rights: "All rights reserved.",
     },
     cookieBanner: {
-      text: "This website has no tracking. We only store your language and this choice in your browser.",
+      title: "May we count your visit?",
+      text: "With your permission, we measure which pages are viewed. No cookies and no ads, and we can't see who you are.",
+      more: "Read more",
+      settings: "Analytics preference",
       accept: "Accept",
       decline: "Decline",
     },
@@ -611,7 +614,10 @@ export const translations = {
       rights: "Alle rechten voorbehouden.",
     },
     cookieBanner: {
-      text: "Deze website heeft geen tracking. We bewaren alleen je taal en deze keuze in je browser.",
+      title: "Mogen we je bezoek meetellen?",
+      text: "Met jouw toestemming meten we welke pagina's worden bekeken. Zonder cookies en advertenties, en we zien niet wie je bent.",
+      more: "Lees meer",
+      settings: "Voorkeur voor statistieken",
       accept: "Accepteren",
       decline: "Weigeren",
     },

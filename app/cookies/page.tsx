@@ -15,19 +15,19 @@ const content = {
       },
       {
         heading: "What we store",
-        body: "We store at most two items in your browser: your choice in the cookie banner (accepted or declined) and the language you pick. Both are kept in localStorage so we do not have to ask again on every visit. They are not tracking cookies and are not sent to us.",
+        body: "We store at most two items in your browser: your choice about website statistics (accepted or declined) and the language you pick. Both are kept in localStorage so we do not have to ask again on every visit. They are not tracking cookies and are not sent to us.",
       },
       {
-        heading: "Analytics and tracking",
-        body: "We currently do not use any analytics, advertising, or tracking cookies or scripts. No data is sent to third-party advertising or analytics platforms.",
+        heading: "Website statistics",
+        body: "If you accept, we use Vercel Web Analytics to see how many people visit our website and which pages they view. It records the page, the website you came from, the time, your country, region and city, and your device type, operating system and browser. It places no cookies. Vercel recognises visits with a code derived from the technical data of your request, which is discarded after 24 hours. We cannot see who you are. If you decline, the measuring script is not loaded. We use no advertising cookies or scripts.",
       },
       {
-        heading: "Future changes",
-        body: "We may add privacy-friendly analytics tools in the future to understand which features are most useful. If we do so, we will update this policy, inform you, and ask for your consent before activating any non-essential tracking.",
+        heading: "Changes",
+        body: "If we want to measure more or use another tool, we will update this policy and ask for your consent again first.",
       },
       {
         heading: "Your choices",
-        body: "You can clear your browser storage at any time through your browser settings. Doing so will reset your language and cookie preference, and the consent banner will appear again on your next visit. You can also decline non-essential cookies using the banner at the bottom of the page.",
+        body: "You can change your choice at any time with \"Analytics preference\" at the bottom of every page. If you clear your browser storage, your language and choice are reset and we will ask you again on your next visit.",
       },
       {
         heading: "Contact",
@@ -45,19 +45,19 @@ const content = {
       },
       {
         heading: "Wat wij opslaan",
-        body: "We slaan hooguit twee dingen op in je browser: je keuze in de cookiebanner (geaccepteerd of geweigerd) en de taal die je kiest. Beide staan in localStorage, zodat we het niet bij elk bezoek opnieuw hoeven te vragen. Het zijn geen trackingcookies en ze worden niet naar ons gestuurd.",
+        body: "We slaan hooguit twee dingen op in je browser: je keuze over websitestatistieken (geaccepteerd of geweigerd) en de taal die je kiest. Beide staan in localStorage, zodat we het niet bij elk bezoek opnieuw hoeven te vragen. Het zijn geen trackingcookies en ze worden niet naar ons gestuurd.",
       },
       {
-        heading: "Analytics en tracking",
-        body: "We maken momenteel geen gebruik van analytics-, reclame- of trackingcookies of -scripts. Er worden geen gegevens naar externe advertentie- of analyseplatforms verzonden.",
+        heading: "Websitestatistieken",
+        body: "Als je akkoord gaat, gebruiken we Vercel Web Analytics om te zien hoeveel mensen onze website bezoeken en welke pagina's ze bekijken. Vastgelegd worden de pagina, de website waar je vandaan komt, het tijdstip, je land, regio en stad, en je type apparaat, besturingssysteem en browser. Er worden geen cookies geplaatst. Vercel herkent een bezoek aan een code die is afgeleid van de technische gegevens van je verzoek en die na 24 uur wordt weggegooid. We zien niet wie je bent. Weiger je, dan wordt het meetscript niet geladen. We gebruiken geen reclamecookies of -scripts.",
       },
       {
-        heading: "Toekomstige wijzigingen",
-        body: "We kunnen in de toekomst privacyvriendelijke analysetools toevoegen om inzicht te krijgen in welke functies het meest worden gebruikt. Als we dat doen, zullen we dit beleid bijwerken, je informeren en om toestemming vragen voordat we niet-essentiële tracking activeren.",
+        heading: "Wijzigingen",
+        body: "Willen we meer meten of een ander hulpmiddel gebruiken, dan passen we dit beleid aan en vragen we eerst opnieuw om je toestemming.",
       },
       {
         heading: "Jouw keuzes",
-        body: "Je kunt je browseropslag op elk moment wissen via de instellingen van je browser. Hierdoor worden je taal en cookievoorkeur gewist en verschijnt de cookiebanner bij je volgende bezoek opnieuw. Je kunt ook niet-essentiële cookies weigeren via de banner onderaan de pagina.",
+        body: "Je kunt je keuze altijd wijzigen via \"Voorkeur voor statistieken\" onderaan elke pagina. Wis je de browseropslag, dan worden je taal en keuze gewist en vragen we het bij je volgende bezoek opnieuw.",
       },
       {
         heading: "Contact",

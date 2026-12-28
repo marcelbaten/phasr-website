@@ -15,7 +15,7 @@ const content: Record<"en" | "nl", Policy> = {
       {
         heading: "In short",
         body: [
-          "Phasr has no account, no ads and no tracking. We do not run a server that receives your training data, and we cannot see your plan, your workouts or your health data.",
+          "The Phasr app has no account, no ads and no tracking. We do not run a server that receives your training data, and we cannot see your plan, your workouts or your health data.",
         ],
         list: [
           "Your health data from Apple Health is not sent to us and is not part of the iCloud sync.",
@@ -69,7 +69,8 @@ const content: Record<"en" | "nl", Policy> = {
       {
         heading: "This website",
         body: [
-          "Our website is hosted by Vercel. To deliver the site and keep it secure, Vercel processes technical data such as your IP address and browser type. The legal basis is our legitimate interest in a working and secure website (Article 6(1)(f) GDPR). We use no analytics or tracking cookies. See our cookie policy for what is stored in your browser.",
+          "Our website is hosted by Vercel. To deliver the site and keep it secure, Vercel processes technical data such as your IP address and browser type. The legal basis is our legitimate interest in a working and secure website (Article 6(1)(f) GDPR).",
+          "If you accept, we also measure visits to this website with Vercel Web Analytics: which page is viewed, the website you came from, the time, your country, region and city, and your device type, operating system and browser. This uses no cookies, and Vercel discards the code it uses to recognise a visit after 24 hours. The legal basis is your consent (Article 6(1)(a) GDPR). You can withdraw it at any time with \"Analytics preference\" at the bottom of every page. Vercel is an American company, so data may be processed in the United States. Our cookie policy explains what is stored in your browser.",
           "Did you sign up earlier for the AI Coach waitlist? Then we have your email address, only to let you know when that feature becomes available. The legal basis is your consent (Article 6(1)(a) GDPR). We keep your address until we have notified you or until you ask us to delete it. Sign-ups were delivered to us by Resend, which mainly processes data in the United States under the European Commission's standard contractual clauses.",
         ],
       },
@@ -111,7 +112,7 @@ const content: Record<"en" | "nl", Policy> = {
       {
         heading: "In het kort",
         body: [
-          "Phasr heeft geen account, geen advertenties en geen tracking. We hebben geen server die je trainingsgegevens ontvangt en we kunnen je plan, je trainingen en je gezondheidsgegevens niet zien.",
+          "De Phasr-app heeft geen account, geen advertenties en geen tracking. We hebben geen server die je trainingsgegevens ontvangt en we kunnen je plan, je trainingen en je gezondheidsgegevens niet zien.",
         ],
         list: [
           "Je gezondheidsgegevens uit Apple Health worden niet naar ons gestuurd en horen niet bij de iCloud-synchronisatie.",
@@ -165,7 +166,8 @@ const content: Record<"en" | "nl", Policy> = {
       {
         heading: "Deze website",
         body: [
-          "Onze website wordt gehost door Vercel. Om de site te tonen en te beveiligen, verwerkt Vercel technische gegevens zoals je IP-adres en browsertype. De grondslag is ons gerechtvaardigd belang bij een werkende en veilige website (artikel 6, lid 1, sub f AVG). We gebruiken geen analyse- of trackingcookies. In ons cookiebeleid lees je wat er in je browser wordt bewaard.",
+          "Onze website wordt gehost door Vercel. Om de site te tonen en te beveiligen, verwerkt Vercel technische gegevens zoals je IP-adres en browsertype. De grondslag is ons gerechtvaardigd belang bij een werkende en veilige website (artikel 6, lid 1, sub f AVG).",
+          "Als je akkoord gaat, meten we ook het bezoek aan deze website met Vercel Web Analytics: welke pagina wordt bekeken, de website waar je vandaan komt, het tijdstip, je land, regio en stad, en je type apparaat, besturingssysteem en browser. Dat gebeurt zonder cookies, en Vercel gooit de code waarmee het een bezoek herkent na 24 uur weg. De grondslag is je toestemming (artikel 6, lid 1, sub a AVG). Je kunt die altijd intrekken via \"Voorkeur voor statistieken\" onderaan elke pagina. Vercel is een Amerikaans bedrijf, dus gegevens kunnen in de Verenigde Staten worden verwerkt. In ons cookiebeleid lees je wat er in je browser wordt bewaard.",
           "Heb je je eerder aangemeld voor de wachtlijst van de AI Coach? Dan hebben we je e-mailadres, alleen om je te laten weten wanneer die functie beschikbaar is. De grondslag is je toestemming (artikel 6, lid 1, sub a AVG). We bewaren je adres totdat we je hebben geïnformeerd of totdat je vraagt om het te verwijderen. Aanmeldingen kwamen bij ons binnen via Resend, dat gegevens vooral in de Verenigde Staten verwerkt op basis van de modelcontractbepalingen van de Europese Commissie.",
         ],
       },
