@@ -10,7 +10,7 @@ type Policy = { title: string; updated: string; sections: Section[] };
 const content: Record<"en" | "nl", Policy> = {
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: December 28, 2026",
+    updated: "Last updated: January 2, 2027",
     sections: [
       {
         heading: "In short",
@@ -56,7 +56,9 @@ const content: Record<"en" | "nl", Policy> = {
         body: [
           "Connecting Garmin is optional. You sign in on Garmin's own page inside the app. Phasr does not read or store your password. Your sign-in session and your Garmin display name are stored on your device.",
           "When you sync, your device sends your planned workouts to your Garmin Connect account: name, date, steps, duration, distance and targets such as pace. Phasr does not send health data from Apple Health to Garmin and does not retrieve health data or activities from Garmin. Completed Garmin workouts only reach Phasr through Apple Health, if you turn that on in Garmin Connect.",
-          "You can remove the workouts Phasr sent and disconnect Garmin at any time in the app. Garmin's own privacy policy applies to what is stored in your Garmin account.",
+          "Phasr uses your Garmin connection only to send your planned workouts to your account, keep them up to date and remove them. We do not sell data from your Garmin account and do not share it with third parties. If you use iCloud, the ID of a workout sent to Garmin syncs with your plan through your own iCloud, which Apple stores for you.",
+          "No AI systems process your Garmin data, and we do not use it to train, evaluate or improve AI models.",
+          "You can see and change your planned workouts in Phasr and in Garmin Connect. You can remove the workouts Phasr sent, and withdraw your consent by disconnecting Garmin, at any time in the app. Disconnecting deletes your Garmin session and display name from your device. Garmin's own privacy policy applies to what is stored in your Garmin account, and you can export or delete that data at Garmin.",
         ],
       },
       {
@@ -107,7 +109,7 @@ const content: Record<"en" | "nl", Policy> = {
   },
   nl: {
     title: "Privacybeleid",
-    updated: "Laatste update: 28 december 2026",
+    updated: "Laatste update: 2 januari 2027",
     sections: [
       {
         heading: "In het kort",
@@ -153,7 +155,9 @@ const content: Record<"en" | "nl", Policy> = {
         body: [
           "Garmin koppelen is optioneel. Je logt in op de eigen pagina van Garmin, binnen de app. Phasr leest en bewaart je wachtwoord niet. Je inlogsessie en je Garmin-weergavenaam worden op je toestel bewaard.",
           "Als je synchroniseert, stuurt je toestel je geplande trainingen naar je Garmin Connect-account: naam, datum, stappen, duur, afstand en doelen zoals tempo. Phasr stuurt geen gezondheidsgegevens uit Apple Health naar Garmin en haalt geen gezondheidsgegevens of activiteiten op bij Garmin. Voltooide Garmin-workouts komen alleen via Apple Health in Phasr, als je dat in Garmin Connect aanzet.",
-          "Je kunt de trainingen die Phasr heeft gestuurd altijd verwijderen en Garmin ontkoppelen in de app. Voor wat er in je Garmin-account staat, geldt het privacybeleid van Garmin.",
+          "Phasr gebruikt je Garmin-koppeling alleen om je geplande trainingen naar je account te sturen, bij te werken en te verwijderen. We verkopen geen gegevens uit je Garmin-account en delen ze niet met derden. Gebruik je iCloud, dan gaat het nummer van een training die naar Garmin is gestuurd met je plan mee via je eigen iCloud, dat Apple voor je bewaart.",
+          "Er verwerken geen AI-systemen je Garmin-gegevens, en we gebruiken ze niet om AI-modellen te trainen, te testen of te verbeteren.",
+          "Je kunt je geplande trainingen bekijken en aanpassen in Phasr en in Garmin Connect. In de app kun je altijd de trainingen verwijderen die Phasr heeft gestuurd, en je toestemming intrekken door Garmin te ontkoppelen. Dan worden je Garmin-sessie en weergavenaam van je toestel verwijderd. Voor wat er in je Garmin-account staat, geldt het privacybeleid van Garmin. Die gegevens kun je bij Garmin exporteren of verwijderen.",
         ],
       },
       {
